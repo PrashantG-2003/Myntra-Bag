@@ -4,24 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Myntra  Bag</title>
-    <style>
-    .bag-button{
-    background-color: lightgreen;
-    border: none;
-    padding: 5px 15px;
-    border-radius: 10px;
-
-
-}
-.wish-button{
-    padding: 5px 15px;
-    border: 2px solid black;
-    border-radius: 10px;
-    text-transform: uppercase;
-
-
-}
-</style>
+    <link rel="stylesheet" href="myntraBag.css">
 </head>
 <body>
     <button class="bag-button" onclick="cartQuantity++;document.querySelector('#cart-summary').innerText = `Your bag has ${cartQuantity} items;`  ">Add to Bag</button>
@@ -32,10 +15,8 @@
 
     <h1 id="cart-summary"></h1>
 
-    <script>
-        let cartQuantity = 0;
-        document.querySelector('#cart-summary').innerText = `Your bag has ${cartQuantity} items;`
-    </script>
+    <script src="myntraBag.js"></script>
+
     
 </body>
 </html>
